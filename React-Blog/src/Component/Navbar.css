@@ -1,0 +1,78 @@
+/* Background */
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #0f2027, #203a43, #2c5364);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar main */
+.navbar {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Glass container */
+.nav-container {
+  display: flex;
+  gap: 30px;
+  padding: 15px 40px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+}
+
+/* Links */
+.nav-container a {
+  text-decoration: none;
+  color: #ccc;
+  font-size: 16px;
+  position: relative;
+  transition: 0.3s;
+}
+
+/* Hover glow */
+.nav-container a:hover {
+  color: #00ffff;
+  text-shadow: 0 0 8px #00ffff;
+}
+
+/* Active link */
+.nav-container a.active {
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ffff;
+}
+
+/* Neon underline effect */
+.nav-container a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: #00ffff;
+  transition: 0.3s;
+  box-shadow: 0 0 10px #00ffff;
+}
+
+.nav-container a:hover::after {
+  width: 100%;
+}
+
+.nav-container a.active::after {
+  width: 100%;
+}
+
+/* Smooth animation */
+.nav-container a {
+  transform: translateY(0);
+}
+
+.nav-container a:hover {
+  transform: translateY(-3px);
+}
